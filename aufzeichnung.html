@@ -32,7 +32,7 @@ window.VENDERA={
   pixelSofort:true,  // Testbetrieb seit 23.11.: Pixel lädt sofort, ohne Cookie-Banner (false = wieder mit Zustimmung)
   geschenk:'Dein Magic Script als PDF, mit den häufigsten Einwänden & einer klaren Struktur zum Nachlesen.', // Geschenk im Magic Call (Wortlaut wie in der WhatsApp-Nachricht vom 29.11.)
   // Plätze im Mentoring (Sektion "Plätze"): Zahlen bitte immer aktuell halten, sie müssen stimmen
-  mentoring:{gesamt:10,vergeben:10,extra:5,extraVergeben:0},
+  mentoring:{gesamt:10},  // maximal 10 Plätze, keine Zusatzplätze
   plaetze:'',        // nur ausfüllen, wenn es die Begrenzung wirklich gibt, z. B. 'Sarah führt in der Woche nach dem Workshop 15 Gespräche.'
   impressumUrl:'https://vendera-sales.de/impressum',
   datenschutzUrl:'https://vendera-sales.de/datenschutz'
@@ -172,25 +172,9 @@ window.VENDERA={
 <section class="sec dunkel" id="plaetze-sec">
 <div class="wrap">
 <div class="eyebrow">Plätze im Mentoring</div>
-<h2>Alle <span class="acc">10 Plätze</span> sind vergeben</h2>
-<div class="zaehler">
-<div class="stempel" id="pl-stempel">Ausgebucht</div>
-<div class="z-zahl" aria-label="Plätze vergeben"><b id="pl-vergeben">10</b><i>/</i><b id="pl-gesamt">10</b></div>
-<div class="z-lbl" id="pl-lbl">Plätze erfolgreich vergeben</div>
-<div class="z-bar"><span id="pl-bar" style="width:100%"></span></div>
-<div class="slots" id="pl-slots"></div>
-</div>
-<div class="notiz" id="pl-notiz">
-<p class="gross">Wir haben uns spontan entschieden:</p>
-<p>Wir öffnen <span class="mark">5 weitere Plätze<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M14 34C10 14 70 4 120 6s82 12 74 30c-8 18-90 22-140 18S4 40 22 22" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/></svg></span>!</p>
-<p>5 Frauen haben jetzt noch die Möglichkeit, dabei zu sein. Aber nur, bis der Timer abläuft. Danach ist Schluss.</p>
-<p class="sig">Sarah ♥</p>
-</div>
-<svg class="pfeil" viewBox="0 0 120 74" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M96 4c6 26-12 50-58 58"/><path d="M50 50l-14 12 17 6"/></svg>
+<h2>Nur <span class="acc">10 Plätze</span></h2>
+<p class="lead">Sarah begleitet jede Frau persönlich. Deshalb gibt es maximal 10 Plätze, nur bis Mittwoch, 2.12., 23:59 Uhr. Mehr gibt es nicht.</p>
 <div class="extra-box">
-<div class="extra-lbl">Zusatzplätze</div>
-<div class="slots fuenf" id="pl-extra"></div>
-<div class="extra-frei" id="pl-frei">Noch <b>5 von 5</b> frei</div>
 <div class="timer" role="timer" aria-live="off">
 <div><b data-cd="d">00</b><small>Tage</small></div>
 <div><b data-cd="h">00</b><small>Std</small></div>
@@ -198,7 +182,7 @@ window.VENDERA={
 <div><b data-cd="s">00</b><small>Sek</small></div>
 </div>
 <a href="#buchen" class="btn" data-book>Jetzt Strategie-Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<div class="micro center">Die 5 Zusatzplätze vergibt Sarah im Magic Call.</div>
+<div class="micro center">Die Plätze vergibt Sarah im Magic Call.</div>
 </div>
 </div>
 </section>
@@ -226,7 +210,7 @@ window.VENDERA={
 <details><summary>Was kostet der Call?</summary><p>Nichts. Der Magic Call ist kostenlos. Dein Magic Script als PDF bekommst du im Call geschenkt, egal wie du dich danach entscheidest.</p></details>
 <details><summary>Muss ich danach etwas kaufen?</summary><p>Nein. Wenn die Vendera Sales Methode zu dir passt, zeigt Sarah dir am Ende, wie die Zusammenarbeit aussieht. Wenn nicht, sagt sie dir das ehrlich. Die Entscheidung triffst du.</p></details>
 <details><summary>Wie bereite ich mich vor?</summary><p>Denk an zwei oder drei Gespräche aus den letzten Wochen, die ohne Abschluss geendet haben. Wo ist es gekippt? Was hat die Interessentin gesagt, und was hast du geantwortet? Mehr brauchst du nicht.</p></details>
-<details><summary>Ich habe die Aufzeichnung noch nicht ganz gesehen. Kann ich trotzdem buchen?</summary><p>Ja. Der Call baut auf deinen eigenen Gesprächen auf, nicht auf dem Workshop. Wichtig ist nur: Die Zusatzplätze gibt es nur bis Mittwoch, 2.12., 23:59 Uhr. Buch dir deshalb lieber jetzt einen Termin.</p></details>
+<details><summary>Ich habe die Aufzeichnung noch nicht ganz gesehen. Kann ich trotzdem buchen?</summary><p>Ja. Der Call baut auf deinen eigenen Gesprächen auf, nicht auf dem Workshop. Wichtig ist nur: Es gibt maximal 10 Plätze, und nur bis Mittwoch, 2.12., 23:59 Uhr. Buch dir deshalb lieber jetzt einen Termin.</p></details>
 <div class="faq-h">Zur Vendera Sales Methode</div>
 <details><summary>Was genau bekomme ich?</summary><p>4 Monate Mentoring mit Sarah: 5 Module vom Gesprächsleitfaden bis zum systematischen Follow-up, jeden Montag einen Live-Call, täglichen Support per WhatsApp und Feedback auf deine echten Calls. Dazu die vier Boni: Analyse von zwei deiner aufgezeichneten Gespräche, Einwand-Handling-Sheets, Checklisten für Vorbereitung und Follow-up und das Workbook „Geheimnisse der Verkaufspsychologie“.<br><br><b>Aber viel wichtiger als all das:</b> Du hast ein für alle Mal verstanden, wie du verkaufst. Diesen Skill kann dir niemand mehr nehmen. Du wirst bis an dein Lebensende verkaufen können.</p></details>
 <details><summary>Was kostet das Mentoring?</summary><p>Regulär 4.997 €. Als Workshop-Teilnehmerin investierst du 2.997 €, aber nur bis Mittwoch, 2.12., 23:59 Uhr. Danach gilt wieder der reguläre Preis.</p></details>
@@ -239,7 +223,7 @@ window.VENDERA={
 <details><summary>Passt das auch, wenn ich mein eigenes Angebot verkaufe?</summary><p>Ja. Die Methode ist für Frauen, die schon Verkaufsgespräche führen. Egal ob für dein eigenes Angebot oder als Closerin oder Setterin für jemand anderen.</p></details>
 <details><summary>Ist das eine Gruppe oder 1:1?</summary><p>Beides. Jeden Montag Live-Call mit der Gruppe, dazu persönliche Begleitung von Sarah: Feedback auf deine eigenen Calls, die Analyse deiner Gespräche und täglicher Austausch per WhatsApp.</p></details>
 <details><summary>Wie funktioniert die Erfolgsgarantie?</summary><p>Sarah arbeitet so lange mit dir, bis du dein Investment wieder reingeholt hast und darüber hinaus verdienst. Klappt das in den vier Monaten noch nicht, bleibst du drin und machst jeden Montag beim Live-Training mit, ohne einen Euro extra. Deine Seite der Abmachung: mitmachen und deine Gespräche führen. Die Details besprecht ihr im Magic Call.</p></details>
-<details><summary>Was passiert, wenn die 5 Zusatzplätze weg sind?</summary><p>Dann ist das Mentoring voll. Sarah begleitet jede Frau persönlich, deshalb gibt es nicht mehr Plätze. Die Plätze vergibt sie im Magic Call, in der Reihenfolge der Gespräche.</p></details>
+<details><summary>Wie viele Plätze gibt es?</summary><p>Maximal 10. Sarah begleitet jede Frau persönlich, deshalb gibt es nicht mehr. Die Plätze vergibt sie im Magic Call, in der Reihenfolge der Gespräche.</p></details>
 </div>
 <div class="sec-cta"><a href="#buchen" class="btn" data-book>Strategie-Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><div class="micro center">Noch eine Frage offen? Stell sie Sarah direkt im Call.</div></div>
 </div>
@@ -250,7 +234,7 @@ window.VENDERA={
 <div class="wrap">
 <div class="eyebrow">Jetzt bist du dran</div>
 <h2 id="schluss-titel">Du hast den Workshop gesehen. Jetzt machen wir es konkret.</h2>
-<p class="lead" id="schluss-text">Buch dir deinen kostenlosen Magic Call, solange die Aufzeichnung online ist und die Zusatzplätze noch frei sind.</p>
+<p class="lead" id="schluss-text">Buch dir deinen kostenlosen Magic Call, solange die Aufzeichnung online ist und es noch Plätze gibt.</p>
 <a href="#buchen" class="btn" data-book style="min-width:min(100%,340px)">Strategie-Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <div class="stats">
 <div class="stat"><b class="acc">20+</b><span>Personal Brands begleitet</span></div>
@@ -306,21 +290,8 @@ window.VENDERA={
   }
   tick();tick2();setInterval(function(){tick();tick2();},1000);
 
-  // Plätze im Mentoring
-  (function(){
-    var M=C.mentoring;var sec=$('plaetze-sec');
-    if(!M||!sec)return;
-    if(Date.now()>end){sec.hidden=true;return;}
-    var PERSON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c0-4.2 3.6-7 8-7s8 2.8 8 7z"/></svg>';
-    var FREI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>';
-    function reihe(el,n,voll){var h='';for(var i=0;i<n;i++)h+=i<voll?'<span class="slot" title="vergeben">'+PERSON+'</span>':'<span class="slot offen" title="frei">'+FREI+'</span>';el.innerHTML=h;}
-    var g=M.gesamt||10,v=Math.min(M.vergeben||0,g),x=M.extra||0,xv=Math.min(M.extraVergeben||0,x);
-    $('pl-vergeben').textContent=v;$('pl-gesamt').textContent=g;$('pl-bar').style.width=Math.round(v/g*100)+'%';
-    reihe($('pl-slots'),g,v);reihe($('pl-extra'),x,xv);
-    if(v<g){$('pl-stempel').hidden=true;$('pl-lbl').textContent='Plätze vergeben';}
-    var frei=x-xv;
-    $('pl-frei').innerHTML=frei>0?'Noch <b>'+frei+' von '+x+'</b> frei':'<b>Auch die Zusatzplätze sind vergeben.</b>';
-  })();
+  // Plätze im Mentoring: Sektion nach Ende des Angebots ausblenden
+  (function(){var sec=$('plaetze-sec');if(sec&&Date.now()>end)sec.hidden=true;})();
   if(vorher&&Date.now()>=START){var tm=document.querySelector('[role=timer]');if(tm)tm.hidden=true;}
 
   // Rechtliche Links
