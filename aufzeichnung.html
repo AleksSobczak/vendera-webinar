@@ -22,7 +22,7 @@
 window.VENDERA={
   replayUrl:'https://d2idm5oeepzhbh.cloudfront.net/u346702/1657359-345285492624773983.mp4', // MP4 läuft im eigenen Player, sonst Einbettungs-Link (iframe)
   replayPoster:'assets/video/replay-poster.jpg?v=1',
-  replayLabel:'Aufzeichnung ansehen · 1:54 Std.',
+  replayLabel:'Aufzeichnung ansehen',
   buchungslink:'https://calendly.com/d/dwc4-6t5-634/dein-magic-call?utm_medium=replay',
   formEndpoint:'https://phpafnimpbwbqgswqxqc.supabase.co/functions/v1/vendera-intake', // zählt Aufrufe und Klicks auf "Termin buchen" (anonym)
   metaPixelId:'1119699347540186',    // Meta-Pixel-ID (lädt erst nach Zustimmung, sendet "Schedule" beim Klick auf Buchen)
@@ -38,7 +38,7 @@ window.VENDERA={
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
 <link rel="stylesheet" href="assets/vplayer.css?v=2">
-<style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}</style>
+<style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}.vp[data-noseek] .vp-ui{display:none!important}.vp[data-noseek] .vp-tap{cursor:pointer}</style>
 </head>
 <body class="hell">
 <div class="bar" id="topbar">
