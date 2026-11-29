@@ -68,8 +68,9 @@
 
     if(noseek){
       var maxT=0;
-      v.addEventListener('timeupdate',function(){if(!v.seeking&&v.currentTime<=maxT+2)maxT=Math.max(maxT,v.currentTime);});
-      v.addEventListener('seeking',function(){if(v.currentTime>maxT+1)v.currentTime=maxT;});
+      function guard(){if(v.currentTime>maxT+1.5){v.currentTime=maxT;return true;}return false;}
+      v.addEventListener('timeupdate',function(){if(!guard())maxT=Math.max(maxT,v.currentTime);});
+      v.addEventListener('seeking',guard); v.addEventListener('seeked',guard); v.addEventListener('loadedmetadata',guard); v.addEventListener('play',guard);
       return;
     }
     function seek(x){var r=bar.getBoundingClientRect();var f=Math.min(1,Math.max(0,(x-r.left)/r.width));if(v.duration)v.currentTime=f*v.duration;}
