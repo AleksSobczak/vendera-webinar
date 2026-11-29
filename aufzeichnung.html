@@ -20,7 +20,9 @@
 <script>
 /* ===== EINSTELLUNGEN ===== */
 window.VENDERA={
-  replayUrl:'',      // Einbettungs-Link der Aufzeichnung (Wistia/YouTube/Vimeo embed)
+  replayUrl:'https://d2idm5oeepzhbh.cloudfront.net/u346702/1657359-345285492624773983.mp4', // MP4 läuft im eigenen Player, sonst Einbettungs-Link (iframe)
+  replayPoster:'assets/video/replay-poster.jpg?v=1',
+  replayLabel:'Aufzeichnung ansehen · 1:54 Std.',
   buchungslink:'https://calendly.com/d/dwc4-6t5-634/dein-magic-call?utm_medium=replay',
   formEndpoint:'https://phpafnimpbwbqgswqxqc.supabase.co/functions/v1/vendera-intake', // zählt Aufrufe und Klicks auf "Termin buchen" (anonym)
   metaPixelId:'1119699347540186',    // Meta-Pixel-ID (lädt erst nach Zustimmung, sendet "Schedule" beim Klick auf Buchen)
@@ -35,6 +37,8 @@ window.VENDERA={
 <link rel="preconnect" href="https://embed-ssl.wistia.com">
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
+<link rel="stylesheet" href="assets/vplayer.css?v=1">
+<style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}</style>
 </head>
 <body class="hell">
 <div class="bar" id="topbar">
@@ -149,6 +153,7 @@ window.VENDERA={
 <div class="sticky" id="sticky"><span><b>Kostenlose Strategie-Session</b><br>30 Minuten mit Sarah</span><a href="#buchen" class="btn" data-book>Termin buchen</a></div>
 <div class="consent" id="consent"><span>Wir möchten messen, wie diese Seite genutzt wird, und nutzen dafür das Meta-Pixel. Das passiert nur mit deiner Zustimmung. Mehr in der <a href="#datenschutz" data-link="datenschutz">Datenschutzerklärung</a>.</span><div><button type="button" id="c-no">Ablehnen</button><button type="button" class="ok" id="c-yes">Einverstanden</button></div></div>
 
+<script src="assets/vplayer.js?v=1"></script>
 <script src="assets/kundinnen.js?v=2"></script>
 <script>
 (function(){
@@ -255,8 +260,19 @@ window.VENDERA={
     $('topbar').hidden=true;
   }else if(C.replayUrl&&!vorher){
     box.innerHTML='';box.style.padding='0';
-    var f=document.createElement('iframe');f.src=C.replayUrl;f.title='Aufzeichnung des Workshops';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
-    box.appendChild(f);
+    if(/\.mp4(\?|$)/i.test(C.replayUrl)){
+      // Eigener Vendera-Player, ohne Wistia
+      var vp=document.createElement('div');vp.className='vp';vp.setAttribute('data-vp','');vp.setAttribute('data-name','replay');
+      vp.setAttribute('data-src-720',C.replayUrl);
+      if(C.replayPoster)vp.setAttribute('data-poster',C.replayPoster);
+      vp.setAttribute('data-label',C.replayLabel||'Aufzeichnung ansehen');
+      box.appendChild(vp);
+      window.vpEvent=function(n){zaehle('replay_'+n);};
+      if(window.vpInit)window.vpInit();
+    }else{
+      var f=document.createElement('iframe');f.src=C.replayUrl;f.title='Aufzeichnung des Workshops';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+      box.appendChild(f);
+    }
   }
 })();
 </script>
