@@ -37,7 +37,7 @@ window.VENDERA={
 <link rel="preconnect" href="https://embed-ssl.wistia.com">
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
-<link rel="stylesheet" href="assets/vplayer.css?v=1">
+<link rel="stylesheet" href="assets/vplayer.css?v=2">
 <style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}</style>
 </head>
 <body class="hell">
@@ -153,7 +153,7 @@ window.VENDERA={
 <div class="sticky" id="sticky"><span><b>Kostenlose Strategie-Session</b><br>30 Minuten mit Sarah</span><a href="#buchen" class="btn" data-book>Termin buchen</a></div>
 <div class="consent" id="consent"><span>Wir möchten messen, wie diese Seite genutzt wird, und nutzen dafür das Meta-Pixel. Das passiert nur mit deiner Zustimmung. Mehr in der <a href="#datenschutz" data-link="datenschutz">Datenschutzerklärung</a>.</span><div><button type="button" id="c-no">Ablehnen</button><button type="button" class="ok" id="c-yes">Einverstanden</button></div></div>
 
-<script src="assets/vplayer.js?v=1"></script>
+<script src="assets/vplayer.js?v=2"></script>
 <script src="assets/kundinnen.js?v=2"></script>
 <script>
 (function(){
@@ -262,7 +262,7 @@ window.VENDERA={
     box.innerHTML='';box.style.padding='0';
     if(/\.mp4(\?|$)/i.test(C.replayUrl)){
       // Eigener Vendera-Player, ohne Wistia
-      var vp=document.createElement('div');vp.className='vp';vp.setAttribute('data-vp','');vp.setAttribute('data-name','replay');
+      var vp=document.createElement('div');vp.className='vp';vp.setAttribute('data-vp','');vp.setAttribute('data-name','replay');vp.setAttribute('data-noseek','');
       vp.setAttribute('data-src-720',C.replayUrl);
       if(C.replayPoster)vp.setAttribute('data-poster',C.replayPoster);
       vp.setAttribute('data-label',C.replayLabel||'Aufzeichnung ansehen');

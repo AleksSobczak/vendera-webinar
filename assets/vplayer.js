@@ -17,6 +17,7 @@
     var name=el.getAttribute('data-name')||'video';
     var poster=el.getAttribute('data-poster');
     var label=el.getAttribute('data-label')||'Video ansehen';
+    var noseek=el.hasAttribute('data-noseek'); // kein Vorspulen: ohne Zeitleiste, Sprünge nach vorn werden zurückgesetzt
     el.innerHTML=
       (poster?'<img class="vp-poster" alt="" src="'+poster+'" decoding="async">':'')+
       '<video playsinline preload="none" disablepictureinpicture controlslist="nodownload noplaybackrate"'+(poster?' poster="'+poster+'"':'')+'></video>'+
@@ -25,7 +26,7 @@
       '<div class="vp-ui">'+
         '<button type="button" class="vp-toggle" aria-label="Abspielen oder pausieren"><span class="vp-ico-play">'+I.play+'</span><span class="vp-ico-pause">'+I.pause+'</span></button>'+
         '<span class="vp-tc"><span class="vp-cur">0:00</span><span class="vp-dur"></span></span>'+
-        '<div class="vp-bar" role="slider" tabindex="0" aria-label="Position im Video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="vp-fill"></span><span class="vp-knob"></span></div>'+
+        (noseek?'<span class="vp-space" style="flex:1"></span><div class="vp-bar" hidden><span class="vp-fill"></span><span class="vp-knob"></span></div>':'<div class="vp-bar" role="slider" tabindex="0" aria-label="Position im Video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="vp-fill"></span><span class="vp-knob"></span></div>')+
         '<button type="button" class="vp-mute" aria-label="Ton an oder aus"><span class="vp-ico-on">'+I.on+'</span><span class="vp-ico-off">'+I.off+'</span></button>'+
         '<button type="button" class="vp-fs" aria-label="Vollbild">'+I.fs+'</button>'+
       '</div>';
@@ -65,6 +66,12 @@
       for(var k in marks){if(!marks[k]&&p>=+k){marks[k]=1;ev(name+'_'+k);}}
     });
 
+    if(noseek){
+      var maxT=0;
+      v.addEventListener('timeupdate',function(){if(!v.seeking&&v.currentTime<=maxT+2)maxT=Math.max(maxT,v.currentTime);});
+      v.addEventListener('seeking',function(){if(v.currentTime>maxT+1)v.currentTime=maxT;});
+      return;
+    }
     function seek(x){var r=bar.getBoundingClientRect();var f=Math.min(1,Math.max(0,(x-r.left)/r.width));if(v.duration)v.currentTime=f*v.duration;}
     var drag=false;
     bar.addEventListener('pointerdown',function(e){drag=true;bar.setPointerCapture(e.pointerId);seek(e.clientX);});
