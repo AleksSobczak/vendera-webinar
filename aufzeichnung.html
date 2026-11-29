@@ -28,6 +28,8 @@ window.VENDERA={
   metaPixelId:'1119699347540186',    // Meta-Pixel-ID (lädt erst nach Zustimmung, sendet "Schedule" beim Klick auf Buchen)
   pixelSofort:true,  // Testbetrieb seit 23.11.: Pixel lädt sofort, ohne Cookie-Banner (false = wieder mit Zustimmung)
   geschenk:'',       // nur ausfüllen, wenn es das Geschenk wirklich gibt, z. B. 'Sarahs Einwand-Sheets als PDF'
+  // Plätze im Mentoring (Sektion "Plätze"): Zahlen bitte immer aktuell halten, sie müssen stimmen
+  mentoring:{gesamt:10,vergeben:10,extra:5,extraVergeben:0},
   plaetze:'',        // nur ausfüllen, wenn es die Begrenzung wirklich gibt, z. B. 'Sarah führt in der Woche nach dem Workshop 15 Gespräche.'
   impressumUrl:'https://vendera-sales.de/impressum',
   datenschutzUrl:'https://vendera-sales.de/datenschutz'
@@ -38,6 +40,7 @@ window.VENDERA={
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
 <link rel="stylesheet" href="assets/vplayer.css?v=2">
+<link rel="stylesheet" href="assets/angebot.css?v=1">
 <style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}.vp[data-noseek] .vp-ui{display:none!important}.vp[data-noseek] .vp-tap{cursor:pointer}</style>
 </head>
 <body class="hell">
@@ -94,6 +97,99 @@ window.VENDERA={
 </div>
 </section>
 
+<!-- GARANTIE -->
+<section class="sec" id="garantie">
+<div class="wrap">
+<div class="gar">
+<svg class="seal" viewBox="0 0 200 200" role="img" aria-label="100 % Erfolgsgarantie">
+<defs>
+<linearGradient id="sg-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3E7B2"/><stop offset=".45" stop-color="#D9B666"/><stop offset="1" stop-color="#A97F2C"/></linearGradient>
+<linearGradient id="sg-txt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E7B2"/><stop offset="1" stop-color="#D4B161"/></linearGradient>
+<path id="sg-ring" d="M100,100 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/>
+</defs>
+<polygon fill="url(#sg-gold)" points="100.0,1.0 107.9,9.3 117.2,2.5 123.6,12.1 133.9,7.0 138.5,17.5 149.5,14.3 152.2,25.5 163.6,24.2 164.3,35.7 175.8,36.4 174.5,47.8 185.7,50.5 182.5,61.5 193.0,66.1 187.9,76.4 197.5,82.8 190.7,92.1 199.0,100.0 190.7,107.9 197.5,117.2 187.9,123.6 193.0,133.9 182.5,138.5 185.7,149.5 174.5,152.2 175.8,163.6 164.3,164.3 163.6,175.8 152.2,174.5 149.5,185.7 138.5,182.5 133.9,193.0 123.6,187.9 117.2,197.5 107.9,190.7 100.0,199.0 92.1,190.7 82.8,197.5 76.4,187.9 66.1,193.0 61.5,182.5 50.5,185.7 47.8,174.5 36.4,175.8 35.7,164.3 24.2,163.6 25.5,152.2 14.3,149.5 17.5,138.5 7.0,133.9 12.1,123.6 2.5,117.2 9.3,107.9 1.0,100.0 9.3,92.1 2.5,82.8 12.1,76.4 7.0,66.1 17.5,61.5 14.3,50.5 25.5,47.8 24.2,36.4 35.7,35.7 36.4,24.2 47.8,25.5 50.5,14.3 61.5,17.5 66.1,7.0 76.4,12.1 82.8,2.5 92.1,9.3"/>
+<circle cx="100" cy="100" r="84" fill="#2A211C"/>
+<circle cx="100" cy="100" r="79" fill="none" stroke="#D4B161" stroke-width="1.2" opacity=".8"/>
+<circle cx="100" cy="100" r="56" fill="none" stroke="#D4B161" stroke-width="1" opacity=".55"/>
+<text font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#E1C075"><textPath href="#sg-ring" startOffset="0" textLength="405" lengthAdjust="spacing">ERFOLGSGARANTIE ★ VENDERA SALES ★ ERFOLGSGARANTIE ★ VENDERA SALES ★</textPath></text>
+<text x="100" y="109" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="-1" fill="url(#sg-txt)">100%</text>
+<text x="100" y="129" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="3" fill="#FBF7F0">GARANTIE</text>
+<path d="M88 76l3.2 2.2 3.6-1.4-1 3.7 2.4 3-3.9.2-2.1 3.2-1.4-3.6-3.7-1 3-2.4z" fill="#E1C075" transform="translate(9 -6) scale(.95)"/>
+</svg>
+<div class="gar-t">
+<div class="eyebrow">Mein Versprechen an dich</div>
+<h2>100 % <span class="acc">Erfolgsgarantie</span></h2>
+<p class="gar-q">„Ich arbeite so lange 1:1 mit dir, bis du dein Investment wieder reingeholt hast und mindestens 1 € darüber hinaus verdienst. Und bis deine Abschlussquote nachhaltig gestiegen ist.“</p>
+<p class="gar-p">Klappt das in den vier Monaten noch nicht, bleibst du einfach drin. Jeden Montag Live-Training mit mir, ohne einen Euro extra, bis es drin ist. Das Risiko liegt bei mir, nicht bei dir.</p>
+<div class="gar-sig"><span class="hand">Sarah Florin</span><small>Gründerin von Vendera Sales</small></div>
+</div>
+<div class="gar-cta">
+<a href="#buchen" class="btn" data-book style="min-width:min(100%,340px)">Magic Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div class="micro center">Kostenlos &amp; unverbindlich · 30 Minuten 1:1 mit Sarah</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VALUE STACK -->
+<section class="sec alt" id="wert">
+<div class="wrap">
+<div class="head"><div class="eyebrow">Alles auf einen Blick</div><h2>Das bekommst du in der <span class="acc">Vendera Sales Methode</span></h2><p class="lead">Die Plätze vergibt Sarah im kostenlosen Magic Call. Dein erstes Geschenk bekommst du schon im Call.</p></div>
+<div class="stack">
+<div class="st-row gift"><span class="st-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2 0-4-1-4-3s2-2 4 1c2-3 4-3 4-1s-2 3-4 3z"/></svg></span><div class="st-tx"><span class="st-tag">Im Magic Call</span><b>Dein Magic Script als PDF</b><span>Komplett ausformuliert, auf dein Angebot und deinen Preis angepasst.</span></div><div class="st-v frei">Geschenk</div></div>
+<div class="st-row"><span class="st-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="st-tx"><b>4 Monate Mentoring: die Vendera Sales Methode</b><span>5 Module, jeden Montag Live-Call mit Sarah, täglicher Support per WhatsApp und Feedback auf deine Calls.</span></div><div class="st-v">4.997 €</div></div>
+<div class="st-row"><span class="st-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="st-tx"><span class="st-tag">Bonus 1</span><b>Call-Analyse</b><span>Sarah analysiert zwei deiner aufgezeichneten Verkaufsgespräche im Detail.</span></div><div class="st-v">997 €</div></div>
+<div class="st-row"><span class="st-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="st-tx"><span class="st-tag">Bonus 2</span><b>Einwand-Handling-Sheets</b><span>Klare Antworten auf „kein Geld“, „keine Zeit“ und „passt gerade nicht“.</span></div><div class="st-v">497 €</div></div>
+<div class="st-row"><span class="st-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="st-tx"><span class="st-tag">Bonus 3</span><b>Checklisten für Vorbereitung und Follow-up</b><span>Damit vor und nach jedem Gespräch nichts mehr liegen bleibt.</span></div><div class="st-v">297 €</div></div>
+<div class="st-row"><span class="st-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="st-tx"><span class="st-tag">Bonus 4</span><b>Workbook „Geheimnisse der Verkaufspsychologie“</b><span>Aus über 6.500 Verkaufsgesprächen.</span></div><div class="st-v">497 €</div></div>
+<div class="st-sum"><span>Gesamtwert</span><s>7.285 €</s></div>
+<div class="st-preis">
+<small>Dein Preis als Workshop-Teilnehmerin</small>
+<div class="p">2.997 €<s>4.997 €</s></div>
+<div class="bis">Nur bis Mittwoch, 2.12., 23:59 Uhr</div>
+<div class="st-gar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Mit 100 % Erfolgsgarantie</div>
+<a href="#buchen" class="btn" data-book>Magic Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div class="micro center">Kostenlos &amp; unverbindlich · 30 Minuten 1:1 mit Sarah</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PLÄTZE -->
+<section class="sec dunkel" id="plaetze-sec">
+<div class="wrap">
+<div class="eyebrow">Plätze im Mentoring</div>
+<h2>Alle <span class="acc">10 Plätze</span> sind vergeben</h2>
+<div class="zaehler">
+<div class="stempel" id="pl-stempel">Ausgebucht</div>
+<div class="z-zahl" aria-label="Plätze vergeben"><b id="pl-vergeben">10</b><i>/</i><b id="pl-gesamt">10</b></div>
+<div class="z-lbl" id="pl-lbl">Plätze erfolgreich vergeben</div>
+<div class="z-bar"><span id="pl-bar" style="width:100%"></span></div>
+<div class="slots" id="pl-slots"></div>
+</div>
+<div class="notiz" id="pl-notiz">
+<p class="gross">Wir haben uns spontan entschieden:</p>
+<p>Wir öffnen <span class="mark">5 weitere Plätze<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M14 34C10 14 70 4 120 6s82 12 74 30c-8 18-90 22-140 18S4 40 22 22" fill="none" stroke="#C8553D" stroke-width="3" stroke-linecap="round"/></svg></span>!</p>
+<p>5 Frauen haben jetzt noch die Möglichkeit, dabei zu sein. Aber nur, bis der Timer abläuft. Danach ist Schluss.</p>
+<p class="sig">Sarah ♥</p>
+</div>
+<svg class="pfeil" viewBox="0 0 120 74" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M96 4c6 26-12 50-58 58"/><path d="M50 50l-14 12 17 6"/></svg>
+<div class="extra-box">
+<div class="extra-lbl">Zusatzplätze</div>
+<div class="slots fuenf" id="pl-extra"></div>
+<div class="extra-frei" id="pl-frei">Noch <b>5 von 5</b> frei</div>
+<div class="timer" role="timer" aria-live="off">
+<div><b data-cd="d">00</b><small>Tage</small></div>
+<div><b data-cd="h">00</b><small>Std</small></div>
+<div><b data-cd="m">00</b><small>Min</small></div>
+<div><b data-cd="s">00</b><small>Sek</small></div>
+</div>
+<a href="#buchen" class="btn" data-book>Jetzt Magic Call buchen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div class="micro center">Die 5 Zusatzplätze vergibt Sarah im Magic Call.</div>
+</div>
+</div>
+</section>
+
 <!-- ABLAUF -->
 <section class="sec">
 <div class="wrap">
@@ -111,7 +207,7 @@ window.VENDERA={
 <div class="wrap">
 <div class="head"><div class="eyebrow">Echte Ergebnisse</div><h2>Frauen, die den Schritt gegangen sind</h2></div>
 <div class="grid2" id="ergebnisse"></div>
-<div class="note">Erfahrungen einzelner Kundinnen und Auftraggeberinnen. Ergebnisse sind individuell und keine Garantie.</div>
+<div class="note">Erfahrungen einzelner Kundinnen und Auftraggeberinnen. Ergebnisse sind individuell.</div>
 </div>
 </section>
 
@@ -180,7 +276,30 @@ window.VENDERA={
     var t=Math.floor(d/86400);d-=t*86400;var h=Math.floor(d/3600);d-=h*3600;var m=Math.floor(d/60);var s=d-m*60;
     $('cd-d').textContent=pad(t);$('cd-h').textContent=pad(h);$('cd-m').textContent=pad(m);$('cd-s').textContent=pad(s);
   }
-  tick();setInterval(tick,1000);
+  // Timer in der Plätze-Sektion: läuft immer bis zum Ende des Angebots (Mi 2.12., 23:59 Uhr)
+  var cdEls=document.querySelectorAll('[data-cd]');
+  function tick2(){
+    var d=Math.max(0,Math.floor((end-Date.now())/1000));
+    var v={d:Math.floor(d/86400)};d-=v.d*86400;v.h=Math.floor(d/3600);d-=v.h*3600;v.m=Math.floor(d/60);v.s=d-v.m*60;
+    cdEls.forEach(function(el){el.textContent=pad(v[el.getAttribute('data-cd')]);});
+  }
+  tick();tick2();setInterval(function(){tick();tick2();},1000);
+
+  // Plätze im Mentoring
+  (function(){
+    var M=C.mentoring;var sec=$('plaetze-sec');
+    if(!M||!sec)return;
+    if(Date.now()>end){sec.hidden=true;return;}
+    var PERSON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c0-4.2 3.6-7 8-7s8 2.8 8 7z"/></svg>';
+    var FREI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>';
+    function reihe(el,n,voll){var h='';for(var i=0;i<n;i++)h+=i<voll?'<span class="slot" title="vergeben">'+PERSON+'</span>':'<span class="slot offen" title="frei">'+FREI+'</span>';el.innerHTML=h;}
+    var g=M.gesamt||10,v=Math.min(M.vergeben||0,g),x=M.extra||0,xv=Math.min(M.extraVergeben||0,x);
+    $('pl-vergeben').textContent=v;$('pl-gesamt').textContent=g;$('pl-bar').style.width=Math.round(v/g*100)+'%';
+    reihe($('pl-slots'),g,v);reihe($('pl-extra'),x,xv);
+    if(v<g){$('pl-stempel').hidden=true;$('pl-lbl').textContent='Plätze vergeben';}
+    var frei=x-xv;
+    $('pl-frei').innerHTML=frei>0?'Noch <b>'+frei+' von '+x+'</b> frei':'<b>Auch die Zusatzplätze sind vergeben.</b>';
+  })();
   if(vorher&&Date.now()>=START){var tm=document.querySelector('[role=timer]');if(tm)tm.hidden=true;}
 
   // Rechtliche Links
