@@ -115,3 +115,7 @@
 .sec-cta .btn{min-width:min(100%,340px)}
 .faq-h{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:14px 0 2px}
 .faq-h:first-child{margin-top:0}
+
+/* Aufzeichnung: Play-Button unten links im Vorschaubild, damit Headline und Sarah frei bleiben */
+#replaybox .vp-start{flex-direction:row;align-items:flex-end;justify-content:flex-start;gap:14px;padding:0 0 6.5% 5.9%;background:linear-gradient(0deg,rgba(20,15,12,.35),rgba(20,15,12,0) 40%)}
+@media (max-width:640px){#replaybox .vp-start{gap:10px;padding:0 0 5% 5.5%}#replaybox .vp-start .vp-disc{width:46px;height:46px;box-shadow:0 0 0 6px rgba(225,192,117,.2),0 0 30px rgba(225,192,117,.45)}#replaybox .vp-start .vp-disc svg{width:20px;height:20px}#replaybox .vp-start .vp-lbl{padding:6px 12px;font-size:12px}}
