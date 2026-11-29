@@ -40,7 +40,7 @@ window.VENDERA={
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
 <link rel="stylesheet" href="assets/vplayer.css?v=2">
-<link rel="stylesheet" href="assets/angebot.css?v=1">
+<link rel="stylesheet" href="assets/angebot.css?v=2">
 <style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}.vp[data-noseek] .vp-ui{display:none!important}.vp[data-noseek] .vp-tap{cursor:pointer}</style>
 </head>
 <body class="hell">
@@ -250,7 +250,7 @@ window.VENDERA={
 <div class="consent" id="consent"><span>Wir möchten messen, wie diese Seite genutzt wird, und nutzen dafür das Meta-Pixel. Das passiert nur mit deiner Zustimmung. Mehr in der <a href="#datenschutz" data-link="datenschutz">Datenschutzerklärung</a>.</span><div><button type="button" id="c-no">Ablehnen</button><button type="button" class="ok" id="c-yes">Einverstanden</button></div></div>
 
 <script src="assets/vplayer.js?v=3"></script>
-<script src="assets/kundinnen.js?v=2"></script>
+<script src="assets/kundinnen.js?v=3"></script>
 <script>
 (function(){
   var end=Date.parse('2026-12-02T23:59:00+01:00');
@@ -333,7 +333,7 @@ window.VENDERA={
   if(C.plaetze){$('plaetze-text').textContent=C.plaetze;$('plaetze').hidden=false;}
 
   // Kundinnen-Karten (Daten in assets/kundinnen.js)
-  if(window.zeigeKundinnen)window.zeigeKundinnen($('ergebnisse'));
+  if(window.zeigeKundinnen)window.zeigeKundinnen($('ergebnisse'),'aufz');
 
   // Anonyme Zählung im Vendera-CRM (eigene Ereignisnamen, damit die Zahlen der Anmeldeseite sauber bleiben)
   var SITZUNG=Math.random().toString(36).slice(2)+Date.now().toString(36);

@@ -104,3 +104,8 @@
   .notiz .gross{font-size:29px}
   .pfeil{margin-left:60px}
 }
+
+/* Kundinnen auf der Aufzeichnungsseite: Zahl auf dem Bild */
+.res-zahl{position:absolute;left:14px;top:14px;z-index:3;padding:7px 13px 6px;border-radius:12px;background:linear-gradient(140deg,#ECE2A7,#D9B666);color:#2A211C;font-size:22px;font-weight:900;line-height:1;letter-spacing:-.02em;box-shadow:0 10px 24px -10px rgba(0,0,0,.55)}
+.res-img.spielt .res-zahl{display:none}
+.res-s{font-size:12.5px;line-height:1.45;color:var(--muted);font-weight:600}
