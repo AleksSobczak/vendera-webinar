@@ -122,3 +122,28 @@
 
 /* Leiste unten: Button bleibt einzeilig */
 .sticky .btn{white-space:nowrap;flex:none}
+
+/* Sperre der Aufzeichnung ab Mi 2.12., 23:59 Uhr (Code-Eingabe) */
+html.tor-offen,html.tor-offen body{overflow:hidden}
+.tor{position:fixed;inset:0;z-index:999;overflow-y:auto;background:#1E1814;color:#FBF7F0;font-family:var(--vd-sans)}
+.tor::before{content:"";position:fixed;inset:0;background:url(../img/ms/sarah-hero.jpg) 50% 18%/cover no-repeat;opacity:.09;filter:grayscale(.4);pointer-events:none}
+.tor::after{content:"";position:fixed;inset:0;background:radial-gradient(60% 55% at 50% 30%,rgba(212,177,97,.16),transparent 70%),linear-gradient(180deg,rgba(30,24,20,.55),#1E1814 92%);pointer-events:none}
+.tor-in{position:relative;z-index:1;min-height:100%;max-width:640px;margin:0 auto;padding:48px 20px 56px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px}
+.tor-logo{height:40px;width:auto}
+.tor-pill{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border:1px solid rgba(251,247,240,.22);border-radius:999px;background:rgba(251,247,240,.06);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.tor-pill i{width:9px;height:9px;border-radius:50%;background:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}
+.tor-schloss{width:112px;height:112px;filter:drop-shadow(0 18px 30px rgba(169,127,44,.35))}
+.tor h1{margin:0;color:#FBF7F0;font-weight:400;font-size:clamp(38px,7vw,62px);line-height:1.05;letter-spacing:-.035em}
+.tor-acc{font-family:var(--vd-akzent);font-style:italic;color:#D4B161;letter-spacing:0;display:inline-block;padding-bottom:4px;border-bottom:3px solid #D4B161;border-radius:2px}
+.tor-lead{margin:0;font-size:clamp(16px,2.3vw,19px);line-height:1.6;color:rgba(251,247,240,.82)}
+.tor-lead b{color:#FBF7F0}
+.tor-box{width:100%;max-width:440px;margin-top:6px;padding:24px 22px;border:1px solid rgba(225,192,117,.35);border-radius:20px;background:rgba(251,247,240,.05);display:flex;flex-direction:column;gap:12px}
+.tor-box label{font-weight:700;font-size:16px}
+.tor-box input{width:100%;height:56px;border-radius:14px;border:1.5px solid rgba(225,192,117,.5);background:rgba(0,0,0,.25);color:#FBF7F0;font:inherit;font-size:18px;text-align:center;letter-spacing:.04em;outline:none}
+.tor-box input:focus{border-color:#E1C075;box-shadow:0 0 0 4px rgba(225,192,117,.2)}
+.tor-box input::placeholder{color:rgba(251,247,240,.45)}
+.tor-box .btn{width:100%;justify-content:center}
+.tor-fehler{min-height:18px;font-size:14px;font-weight:700;color:#F08A6E}
+.tor-klein{margin:0;font-size:13.5px;color:rgba(251,247,240,.6)}
+.tor-klein a{color:#E1C075}
+@media (max-width:560px){.tor-pill{font-size:11px;letter-spacing:.06em;padding:8px 13px}.tor-schloss{width:96px;height:96px}}
