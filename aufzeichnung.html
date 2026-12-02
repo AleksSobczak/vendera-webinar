@@ -44,7 +44,7 @@ window.VENDERA={
 <link rel="stylesheet" href="assets/vendera.css?v=37">
 <link rel="stylesheet" href="assets/schrift.css?v=3">
 <link rel="stylesheet" href="assets/vplayer.css?v=2">
-<link rel="stylesheet" href="assets/angebot.css?v=7">
+<link rel="stylesheet" href="assets/angebot.css?v=8">
 <style>.vbox .vp{position:absolute;inset:0;width:100%;height:100%}.vp[data-noseek] .vp-ui{display:none!important}.vp[data-noseek] .vp-tap{cursor:pointer}</style>
 </head>
 <body class="hell">
@@ -67,7 +67,7 @@ window.VENDERA={
 </div>
 
 <div class="bar" id="topbar">
-<div class="bar-t"><span class="dot pulse"></span><span id="bar-text">Die Aufzeichnung ist nur noch kurz online:</span></div>
+<div class="bar-t"><span class="dot pulse"></span><span id="bar-text"><span class="lang">Die Aufzeichnung ist nur noch kurz online:</span><span class="kurz">Nur noch online:</span></span></div>
 <div class="timer" role="timer" aria-live="off">
 <div><b id="cd-d">00</b><small>Tage</small></div>
 <div><b id="cd-h">00</b><small>Std</small></div>
@@ -302,7 +302,7 @@ window.VENDERA={
   function tick(){
     var d=Math.max(0,Math.floor((ziel-Date.now())/1000));
     var t=Math.floor(d/86400);d-=t*86400;var h=Math.floor(d/3600);d-=h*3600;var m=Math.floor(d/60);var s=d-m*60;
-    $('cd-d').textContent=pad(t);$('cd-h').textContent=pad(h);$('cd-m').textContent=pad(m);$('cd-s').textContent=pad(s);
+    $('cd-d').textContent=pad(t);$('cd-d').parentNode.hidden=(t===0);$('cd-h').textContent=pad(h);$('cd-m').textContent=pad(m);$('cd-s').textContent=pad(s);
   }
   // Timer in der Plätze-Sektion: läuft immer bis zum Ende des Angebots (Mi 2.12., 23:59 Uhr)
   var cdEls=document.querySelectorAll('[data-cd]');
@@ -387,7 +387,7 @@ window.VENDERA={
 
   // Sperre mit Code (ab Mi 2.12., 23:59 Uhr)
   if(gesperrt){
-    $('bar-text').textContent='Mit Code freigeschaltet. Online bis Donnerstag, 23:59 Uhr:';
+    $('bar-text').innerHTML='<span class="lang">Mit Code freigeschaltet. Online bis Donnerstag, 23:59 Uhr:</span><span class="kurz">Freigeschaltet bis Do:</span>';
     $('badge').textContent='Mit Code freigeschaltet';
     var tor=$('tor');
     var frei=store('vendera_code')===CODE_HASH&&!/[?&]tore=code\b/.test(location.search);
