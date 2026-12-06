@@ -166,3 +166,4 @@ html.tor-offen,html.tor-offen body{overflow:hidden}
   #topbar .timer b{font-size:14px}
   #topbar .timer small{font-size:9px}
 }
+#topbar .timer[hidden]{display:none}
