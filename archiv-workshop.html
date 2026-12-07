@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archiv · Das Magic Script | Kostenloser Live-Workshop mit Sarah Florin</title>
+<meta name="description" content="Sonntag, 29.11., 11:00 Uhr: Sarah Florin gibt dir live ihr Magic Script, die Worte auf „zu teuer“ und „Ich überlege es mir“. 90 Minuten, kostenlos.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Das Magic Script | Kostenloser Live-Workshop mit Sarah Florin">
+<meta property="og:description" content="Sonntag, 29.11., 11:00 Uhr: Sarah Florin gibt dir live ihr Magic Script, die Worte auf „zu teuer“ und „Ich überlege es mir“. 90 Minuten, kostenlos.">
+<meta property="og:url" content="https://workshop.vendera-sales.de/">
+<meta property="og:image" content="https://workshop.vendera-sales.de/img/og-magic-script.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" as="image" href="img/ms/sarah-hero.jpg">
+<link rel="stylesheet" href="assets/schrift.css?v=3">
+<link rel="stylesheet" href="assets/vplayer.css?v=1">
+<script>/* Seite im Aufbau von Fynn Röber (seit 25.11.). Kein A/B-Test mehr, alle sehen diese Seite. */
+window.VD_VARIANTE='a';</script>
+<script>/* WebinarJam-Formular: nach erfolgreicher Anmeldung schickt es "redirect".
+   Wir fangen das vor WebinarJam ab, zählen die Anmeldung und leiten auf unsere Danke-Seite. */
+(function(){window.addEventListener('message',function(e){
+  var o='';try{o=new URL(e.origin).hostname;}catch(x){}
+  if(!/(^|\.)webinarjam\.com$/.test(o))return;
+  var d=e.data||{}; if(d.func!=='redirect')return;
+  e.stopImmediatePropagation();
+  var eid='';try{eid=window.vdWjAnmeldung?window.vdWjAnmeldung():'';}catch(x){}
+  try{sessionStorage.setItem('vendera_anmeldung',JSON.stringify({quelle:'webinarjam',t:Date.now(),eid:eid}));}catch(x){}
+  setTimeout(function(){location.href='danke'+(location.search||'');},150);
+},false);})();</script>
+<style>
+:root{
+  --ink:#2A211C;--ink2:#1E1814;--ink3:#3A2F28;--cream:#FBF7F0;--sand:#F3ECDF;--white:#fff;
+  --gold:#A97F2C;--gold2:#D4B161;--gold3:#E8D3A0;--line:rgba(169,127,44,.22);--muted:rgba(42,33,28,.68);
+  --r:18px;--w:760px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.6 var(--vd-sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.acc{font-family:var(--vd-akzent);font-style:italic;color:var(--gold);font-size:1.08em;letter-spacing:0}
+.on-dark .acc{color:var(--gold2)}
+h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.028em;line-height:1.08}
+h2{font-size:clamp(30px,5.2vw,44px)}
+.eyebrow{display:block;font:700 11.5px/1 var(--vd-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.sec{padding:72px 0}
+.center{text-align:center}
+.lead{color:var(--muted);font-size:17px;max-width:600px;margin:14px auto 0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:16px 30px;border-radius:14px;
+  background:linear-gradient(180deg,#DDBD6E 0%,var(--gold2) 45%,#C29A47 100%);color:var(--ink);text-decoration:none;
+  font:700 17px/1.2 var(--vd-sans);letter-spacing:.01em;box-shadow:0 14px 34px -12px rgba(169,127,44,.75),inset 0 1px 0 rgba(255,255,255,.45);cursor:pointer;border:0}
+.btn:hover{filter:brightness(1.04)}
+.btn svg{flex:none}
+.btn.full{width:100%}
+.micro{margin-top:12px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center}
+.micro span{white-space:nowrap}
+.on-dark .micro{color:rgba(255,255,255,.72)}
+.cta-row{margin-top:34px;text-align:center}
+
+/* Leiste oben + Kopf */
+.topbar{background:var(--ink2);color:#fff;text-align:center;font:700 11.5px/1 var(--vd-sans);letter-spacing:.12em;text-transform:uppercase;padding:11px 12px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#D2483F;box-shadow:0 0 0 3px rgba(210,72,63,.22);margin-right:8px;vertical-align:1px}
+.kopf{position:absolute;left:0;right:0;z-index:3}
+.kopf .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.kopf img{height:30px;width:auto;filter:brightness(0) invert(1)}
+.kopf .wrap{padding-top:0;padding-bottom:0}
+.kopf small{font:700 11px/1 var(--vd-sans);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+
+/* Hero */
+.hero{position:relative;background:var(--ink2);color:#fff;overflow:hidden}
+.hero-bild{position:absolute;inset:0 0 0 auto;width:62%;background:url(img/ms/sarah-hero.jpg) 50% 18%/cover no-repeat}
+.hero-bild:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink2) 0%,rgba(30,24,20,.86) 28%,rgba(30,24,20,.25) 62%,rgba(30,24,20,.05) 100%),linear-gradient(0deg,var(--ink2) 0%,rgba(30,24,20,0) 30%)}
+.hero>.wrap{position:relative;z-index:2;padding-top:104px;padding-bottom:56px}
+.hero-text{max-width:430px}
+.pills{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  font:700 11px/1 var(--vd-sans);letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(6px)}
+.hero h1{font-size:clamp(40px,7.4vw,62px);line-height:1.02;letter-spacing:-.035em}
+.hero h1 .acc{display:inline-block;font-size:1.06em;line-height:1.05}
+.hero .sub{margin:18px 0 0;font-size:17.5px;line-height:1.55;color:rgba(255,255,255,.82)}
+.hero .sub b{color:#fff}
+.termin{display:flex;align-items:center;gap:14px;margin-top:26px;padding:13px 16px;border-radius:16px;background:rgba(20,16,13,.72);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px);max-width:390px}
+.kal{flex:none;width:50px;height:54px;border-radius:12px;background:linear-gradient(180deg,#E3C47C,#C9A04E);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;line-height:1}
+.kal b{font-size:21px}.kal small{font-size:9.5px;letter-spacing:.12em;margin-top:3px}
+.termin .t1{font:700 10.5px/1 var(--vd-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.termin .t2{font-size:18px;font-weight:700;margin-top:6px}
+.termin .t3{font-size:13.5px;color:rgba(255,255,255,.7);margin-top:3px}
+.hero .btn{margin-top:18px;width:100%;max-width:390px}
+.hero .micro{justify-content:flex-start;max-width:390px}
+
+/* Zahlen-Leiste */
+.zahlen{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.06)}
+.zahlen .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding-top:22px;padding-bottom:22px}
+.z{text-align:center;padding:0 8px}
+.z+.z{border-left:1px solid rgba(255,255,255,.12)}
+.z b{display:block;font:italic 400 clamp(24px,4.4vw,32px)/1 var(--vd-akzent);color:var(--gold2)}
+.z span{display:block;margin-top:7px;font:700 10.5px/1.35 var(--vd-sans);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.66)}
+
+/* Video */
+.nachricht{margin:38px 0 8px;font-weight:700;font-size:18px;text-align:center}
+.videobox{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -34px rgba(42,33,28,.55);background:#000;aspect-ratio:16/9}
+.videobox .vp{width:100%;height:100%}
+
+/* Karten */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.karte{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 22px;overflow:hidden}
+.karte .nr{position:absolute;right:14px;top:4px;font:italic 400 64px/1 var(--vd-akzent);color:rgba(169,127,44,.13)}
+.karte .k1{font:700 11px/1 var(--vd-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.karte h3{font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin-top:10px}
+.karte p{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.vd-pi{display:flex;width:40px;height:40px;border-radius:11px;align-items:center;justify-content:center;background:rgba(169,127,44,.12);color:var(--gold);margin-bottom:14px}
+
+.hell{background:var(--white)}
+.sand{background:var(--sand)}
+
+/* Für wen */
+.fuerwen{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:center}
+.fw-bild{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#ddd url(img/ms/sarah-portrait.jpg) 50% 30%/cover}
+.fw-tags{position:absolute;left:12px;bottom:12px;display:flex;flex-direction:column;gap:6px}
+.fw-tags span{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(30,24,20,.78);color:#fff;font:700 11px/1 var(--vd-sans);letter-spacing:.06em;backdrop-filter:blur(6px);width:max-content}
+.fw-tags span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold2)}
+.fuerwen h2{font-size:clamp(30px,4.8vw,40px)}
+.fuerwen p{margin:14px 0 0;color:var(--muted)}
+.liste{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:11px}
+.liste li{display:flex;gap:11px;align-items:flex-start;font-size:16px;line-height:1.45}
+.liste li:before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--gold2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A211C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") 50%/13px no-repeat}
+.liste li.nein:before{background:rgba(42,33,28,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A211C' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") 50%/11px no-repeat}
+.liste li.nein{color:var(--muted)}
+.fuerwen .btn{margin-top:24px}
+
+/* Kundinnen */
+.tm{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.tm-k{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.tm-v{position:relative;aspect-ratio:1/1;background:#222}
+.tm-v button{all:unset;position:absolute;inset:0;cursor:pointer;display:block}
+.tm-v img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.tm-v button:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,24,20,.72) 0%,rgba(30,24,20,.25) 24%,rgba(30,24,20,0) 40%,rgba(30,24,20,0) 78%,rgba(30,24,20,.45) 100%)}
+.tm-q{position:absolute;left:16px;top:14px;right:16px;z-index:2;color:#fff;font:700 15px/1.3 var(--vd-sans);text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.tm-play{position:absolute;left:14px;bottom:14px;z-index:2;width:50px;height:50px;border-radius:50%;background:var(--gold2);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.5)}
+.tm-dauer{position:absolute;right:10px;bottom:10px;z-index:2;padding:4px 8px;border-radius:7px;background:rgba(0,0,0,.6);color:#fff;font:700 11px/1 var(--vd-sans)}
+.tm-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.tm-t{padding:16px 16px 18px}
+.tag{display:inline-block;padding:5px 9px;border-radius:7px;background:rgba(169,127,44,.12);color:var(--gold);font:700 11px/1 var(--vd-sans);letter-spacing:.04em}
+.tm-t h3{font-size:16.5px;font-weight:700;letter-spacing:-.005em;line-height:1.35;margin-top:10px}
+.tm-t p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.hinweis{margin:18px auto 0;font-size:12.5px;color:var(--muted);text-align:center;max-width:560px}
+
+/* Schluss */
+.schluss{background:radial-gradient(120% 80% at 50% 0%,#3A2D22 0%,var(--ink2) 62%);color:#fff;text-align:center}
+.schluss p.lead{color:rgba(255,255,255,.78)}
+.timer{display:flex;justify-content:center;gap:8px;margin:28px 0 6px}
+.timer div{min-width:64px;padding:12px 6px 9px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.timer b{display:block;font:400 30px/1 var(--vd-sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.timer small{display:block;margin-top:6px;font:700 9.5px/1 var(--vd-sans);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.timer-l{font:700 11px/1 var(--vd-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-top:30px}
+.anmeldebox{max-width:480px;margin:26px auto 0;background:#fff;color:var(--ink);border-radius:20px;padding:22px 18px 16px;border-top:5px solid var(--gold2);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.anmeldebox .ab-t{font:700 12px/1 var(--vd-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.anmeldebox .ab-h{font-size:22px;margin-top:8px;letter-spacing:-.02em}
+.wj-inline{min-height:300px}
+.wj-inline iframe{width:100%!important;max-width:100%!important;border:0}
+.wj-ersatz{display:none;padding:24px 4px}
+html.wj-fehler .wj-ersatz{display:block}
+html.wj-fehler .wj-inline{display:none}
+.schluss .zahlen-2{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px}
+.schluss .zahlen-2 .z+.z{border-left:1px solid rgba(255,255,255,.12)}
+
+.fuss{background:var(--ink2);color:rgba(255,255,255,.6);text-align:center;padding:30px 20px 36px;font-size:13px;border-top:1px solid rgba(255,255,255,.06)}
+.fuss img{height:26px;width:auto;margin:0 auto 14px;filter:brightness(0) invert(1);opacity:.85}
+.fuss a{color:rgba(255,255,255,.8);text-decoration:none;margin:0 9px}
+
+/* Popup */
+#vd-wj{position:fixed;inset:0;z-index:2147483000;display:none;align-items:flex-start;justify-content:center;padding:16px;background:rgba(30,24,20,.66);overflow-y:auto}
+#vd-wj.on{display:flex}
+html.vd-wj-offen,html.vd-wj-offen body{overflow:hidden}
+.vd-wj-card{position:relative;width:100%;max-width:460px;margin:64px auto 24px;background:#fff;border-radius:22px;padding:58px 18px 14px;text-align:center;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);border-top:5px solid var(--gold2)}
+.vd-wj-x{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;background:none;font-size:28px;line-height:1;color:rgba(42,33,28,.55);cursor:pointer}
+.vd-wj-foto{position:absolute;left:50%;top:-48px;transform:translateX(-50%);width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 24px -8px rgba(0,0,0,.35)}
+.vd-wj-name{font:700 12px/1 var(--vd-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.vd-wj-titel{margin-top:8px;font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.vd-wj-sub{margin:8px 0 6px;font-size:13.5px;color:var(--muted)}
+.vd-wj-form iframe{width:100%!important;max-width:100%!important;border:0}
+
+/* Cookie-Hinweis (nur aktiv, wenn pixelSofort:false) */
+.vd-consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147482000;display:none;gap:10px;align-items:center;flex-wrap:wrap;max-width:620px;margin:0 auto;padding:12px 14px;border-radius:14px;background:var(--ink2);color:#fff;font-size:12.5px;line-height:1.4;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.vd-consent.on{display:flex}
+.vd-consent span{flex:1 1 260px}
+.vd-consent button{border:1px solid rgba(255,255,255,.3);background:none;color:#fff;border-radius:9px;padding:8px 12px;font:700 12.5px/1 var(--vd-sans);cursor:pointer}
+.vd-consent button.ja{background:var(--gold2);border-color:var(--gold2);color:var(--ink)}
+
+@media (max-width:720px){
+  .sec{padding:56px 0}
+  .kopf small{display:none}
+  .hero-bild{width:100%;height:520px;inset:0 0 auto 0;background-position:56% 12%}
+  .hero-bild:after{background:linear-gradient(180deg,rgba(30,24,20,.45) 0%,rgba(30,24,20,.05) 22%,rgba(30,24,20,.55) 52%,rgba(30,24,20,.92) 78%,var(--ink2) 100%)}
+  .hero>.wrap{padding-top:214px;padding-bottom:36px}
+  .topbar .lang{display:none}
+  .hero-text{max-width:none}
+  .pills{flex-direction:row;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+  .pill{padding:7px 11px;font-size:10px;letter-spacing:.08em}
+  .termin{margin-top:20px}
+  .hero h1{font-size:clamp(34px,9.6vw,42px)}
+  .hero .sub{font-size:16.5px}
+  .termin,.hero .btn,.hero .micro{max-width:none}
+  .grid,.tm{grid-template-columns:1fr}
+  .fuerwen{grid-template-columns:1fr;gap:24px}
+  .fw-bild{aspect-ratio:4/3.4}
+  .fuerwen .btn{width:100%}
+  .z span{font-size:9.5px;letter-spacing:.06em}
+  .timer div{min-width:58px}
+  .timer b{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483001;background:#E1C075;color:#2A211C;text-align:center;font:700 13px/1.4 Arial,sans-serif;padding:8px 14px">Archiv: So sah die Workshop-Seite vom 25.11. bis 2.12.2026 aus. Diese Seite ist nicht öffentlich verlinkt.</div>
+
+<div class="topbar"><span class="dot"></span><span class="lang">Kostenloser </span>Live-Workshop · Sonntag, 29.11. · 11:00 Uhr</div>
+
+<!-- 1 · Hero -->
+<header class="hero on-dark">
+  <div class="kopf"><div class="wrap"><img src="img/ms/logo.png" alt="Vendera Sales" width="140" height="30"><small>Live-Workshop · 90 Minuten</small></div></div>
+  <div class="hero-bild" role="img" aria-label="Sarah Florin"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="pills"><span class="pill"><span class="dot"></span>Kostenloser Live-Workshop</span><span class="pill">90 Min. live mit Sarah Florin</span></div>
+      <h1>Die magischen Worte für <span class="acc" style="white-space:nowrap">15k Monatsumsatz.</span> Wort für Wort.</h1>
+      <p class="sub">Für Unternehmerinnen, Closerinnen und Setterinnen, die selbst verkaufen: <b>Sarahs Magic Script, live gezeigt an echten Einwänden.</b></p>
+      <div class="termin">
+        <div class="kal"><b>29</b><small>NOV</small></div>
+        <div><div class="t1">Live-Workshop</div><div class="t2">Sonntag, 29.11. · 11:00 Uhr</div><div class="t3">90 Minuten · Online &amp; kostenlos</div></div>
+      </div>
+      <a class="btn" href="#anmelden">Jetzt registrieren <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="micro"><span>✓ 100 % kostenlos</span><span>✓ Live mit Sarah</span><span>✓ Aufzeichnung für Angemeldete</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- 2 · Zahlen -->
+<div class="zahlen"><div class="wrap">
+  <div class="z"><b>20+</b><span>Personal Brands begleitet</span></div>
+  <div class="z"><b>6.500+</b><span>Verkaufsgespräche geführt</span></div>
+  <div class="z"><b>1,8 Mio. €</b><span>Umsatz abgeschlossen</span></div>
+</div></div>
+
+<!-- 3 · Das erfährst du + Video + 4 Schritte -->
+<section class="sec">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Das Magic Script</span>
+      <h2>Das erfährst du im <span class="acc">Workshop</span></h2>
+      <p class="lead">An vier Stellen entscheidet sich, ob aus einem guten Gespräch eine zahlende Kundin wird. Sarah zeigt dir live, was sie dort sagt.</p>
+    </div>
+    <p class="nachricht">Meine persönliche Nachricht an dich</p>
+    <div class="videobox"><div class="vp" data-vp data-name="einladung" data-poster="assets/video/einladung-poster.jpg?v=1" data-src-720="assets/video/einladung.mp4?v=1" data-label="Video ansehen · 1:48"></div></div>
+    <div class="grid">
+      <div class="karte"><span class="nr">1</span><span class="k1">Schritt 1</span><h3>Vom ersten Satz an führen</h3><p>Statt Small Talk ein klarer Rahmen: Sie weiß von Anfang an, dass heute entschieden wird. Und sie hört dir anders zu.</p></div>
+      <div class="karte"><span class="nr">2</span><span class="k1">Schritt 2</span><h3>Den Zweifel früh auffangen</h3><p>Das „Nein“ am Ende entsteht im ersten Drittel. Du erkennst den Moment und sprichst ihn an, bevor er dich den Abschluss kostet.</p></div>
+      <div class="karte"><span class="nr">3</span><span class="k1">Schritt 3</span><h3>Den Preis nennen, ohne dich zu erklären</h3><p>Der eine Satz für deinen Preis, dann Stille. Und was du sagst, wenn sie „zu teuer“ sagt.</p></div>
+      <div class="karte"><span class="nr">4</span><span class="k1">Schritt 4</span><h3>„Ich überlege es mir“</h3><p>Drei Sätze, mit denen du herausfindest, was sie wirklich zurückhält, und die Entscheidung noch im Gespräch holst.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#anmelden">Beim Live-Workshop dabei sein <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- 4 · Pain Points -->
+<section class="sec sand">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Kommt dir das bekannt vor?</span>
+      <h2>Gute Gespräche. <span class="acc">Kein Abschluss.</span></h2>
+      <p class="lead">Genau an diesen Stellen setzt das Magic Script an.</p>
+    </div>
+    <div class="grid">
+      <div class="karte"><span class="vd-pi" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9 12h.01M12 12h.01M15 12h.01"/></svg></span><h3>Gespräche geführt, nichts passiert.</h3><p>Du hast geredet, erklärt, gepitcht. Am Ende kam: „Ich überlege es mir.“</p></div>
+      <div class="karte"><span class="vd-pi" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5"/><path d="M12 16.2h.01"/></svg></span><h3>Einwände bringen dich zum Schweigen.</h3><p>„Zu teuer.“ „Keine Zeit.“ Und dir fällt nichts ein, weil es dir niemand beigebracht hat.</p></div>
+      <div class="karte"><span class="vd-pi" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></span><h3>Du improvisierst und hoffst.</h3><p>Kein Skript, keine Struktur, kein System. Manchmal läuft es, meistens nicht.</p></div>
+      <div class="karte"><span class="vd-pi" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9.5v5l4-2.5z"/></svg></span><h3>Kurse gekauft, kein Fortschritt.</h3><p>Videos geschaut, PDFs gelesen. Aber im echten Gespräch fehlen dir trotzdem die Worte.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Für wen -->
+<section class="sec hell">
+  <div class="wrap fuerwen">
+    <div class="fw-bild" role="img" aria-label="Sarah Florin">
+      <div class="fw-tags"><span>Live-Einwandbehandlung</span><span>Wort für Wort</span><span>Kostenlos</span></div>
+    </div>
+    <div>
+      <span class="eyebrow">Passt das zu dir?</span>
+      <h2>Für wen ist dieser <span class="acc">Workshop?</span></h2>
+      <p>Für Frauen, die aktiv verkaufen und bei hochpreisigen Angeboten öfter ein Ja hören wollen, ohne zu drücken.</p>
+      <ul class="liste">
+        <li>Du verkaufst dein eigenes Angebot, als Coach, Beraterin oder Expertin.</li>
+        <li>Du führst als Closerin oder Setterin Gespräche für andere.</li>
+        <li>Du willst wissen, was du auf „zu teuer“ und „Ich überlege es mir“ sagst.</li>
+        <li class="nein">Nicht für dich, wenn du gerade erst überlegst, ob Verkaufen etwas für dich ist.</li>
+      </ul>
+      <a class="btn" href="#anmelden">Jetzt kostenlos dabei sein <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Kundinnen -->
+<section class="sec">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Echte Ergebnisse</span>
+      <h2>Das erzählen Frauen, die mit der <span class="acc">Vendera-Sales-Methode</span> verkaufen</h2>
+    </div>
+    <div class="tm">
+      <div class="tm-k"><div class="tm-v"><button type="button" data-video="Simone" aria-label="Video von Simone abspielen"><img src="img/ms/simone.jpg" alt="" loading="lazy"><span class="tm-q">„Closing darf weiblich sein. Ich muss nicht laut sein.“</span><span class="tm-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2A211C"><path d="M8 5v14l11-7z"/></svg></span><span class="tm-dauer">4:13</span></button></div>
+        <div class="tm-t"><span class="tag">Von 0 auf über 60 %</span><h3>Wie Simone ihre Abschlussrate in zwei Monaten von null auf über 60 Prozent gebracht hat</h3><p>Simone · Closerin, Mentoring-Kundin</p></div></div>
+      <div class="tm-k"><div class="tm-v"><button type="button" data-video="Nadin" aria-label="Video von Nadin abspielen"><img src="img/ms/nadin.jpg" alt="" loading="lazy"><span class="tm-q">„Sie ist soft, sie ist empathisch, aber so stark und so klar.“</span><span class="tm-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2A211C"><path d="M8 5v14l11-7z"/></svg></span><span class="tm-dauer">3:55</span></button></div>
+        <div class="tm-t"><span class="tag">Sicherheit statt Überforderung</span><h3>Wie Nadin aus der Überforderung zu Sicherheit im Vertrieb gefunden hat</h3><p>Nadin · Closerin, Mentoring-Kundin</p></div></div>
+      <div class="tm-k"><div class="tm-v"><button type="button" data-video="Tina" aria-label="Video von Tina abspielen"><img src="img/ms/tina.jpg" alt="" loading="lazy"><span class="tm-q">„Ich übernehme die Führung. Ich halte mich nicht mehr klein.“</span><span class="tm-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2A211C"><path d="M8 5v14l11-7z"/></svg></span><span class="tm-dauer">3:00</span></button></div>
+        <div class="tm-t"><span class="tag">Klarheit statt mehr Aufwand</span><h3>Wie Tina aufgehört hat, immer mehr zu machen, und heute im Gespräch führt</h3><p>Tina · Closerin, Mentoring-Kundin</p></div></div>
+      <div class="tm-k"><div class="tm-v"><button type="button" data-video="Laura" aria-label="Video von Laura abspielen"><img src="img/ms/laura.jpg" alt="" loading="lazy"><span class="tm-q">„Man spürt bei ihr diese Energie, diese Power.“</span><span class="tm-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2A211C"><path d="M8 5v14l11-7z"/></svg></span><span class="tm-dauer">1:26</span></button></div>
+        <div class="tm-t"><span class="tag">Sarah im eigenen Vertrieb</span><h3>Warum Laura Sarah den Vertrieb in ihrem Unternehmen anvertraut</h3><p>Laura · Unternehmerin, Auftraggeberin</p></div></div>
+    </div>
+    <p class="hinweis">Erfahrungen einzelner Kundinnen und Auftraggeberinnen. Ergebnisse sind individuell und keine Garantie.</p>
+  </div>
+</section>
+
+<!-- 7 · Schluss mit Anmeldung -->
+<section class="sec schluss on-dark" id="anmelden">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold2)">Sonntag, 29.11. · 11:00 Uhr</span>
+    <h2>Dieselben Gespräche. <span class="acc">Andere Worte.</span></h2>
+    <p class="lead">90 Minuten, live und kostenlos. Du bekommst das Magic Script Wort für Wort, siehst Sarahs Live-Einwandbehandlung und stellst deine Fragen.</p>
+    <div id="vd-timer"><div class="timer-l vd-t-l">Der Live-Workshop startet in</div>
+      <div class="timer vd-t-row"><div><b data-t="d">00</b><small>Tage</small></div><div><b data-t="h">00</b><small>Std.</small></div><div><b data-t="m">00</b><small>Min.</small></div><div><b data-t="s">00</b><small>Sek.</small></div></div></div>
+    <div class="anmeldebox">
+      <div class="ab-t">Kostenlose Anmeldung</div>
+      <div class="ab-h">Trag dich jetzt ein</div>
+      <div class="wj-embed-wrapper wj-inline" data-webinar-hash="8wwwymty"></div>
+      <div class="wj-ersatz"><a class="btn full" href="https://event.webinarjam.com/register/2/8wwwymty" rel="noopener">Zur Anmeldung</a></div>
+    </div>
+    <div class="micro"><span>✓ 100 % kostenlos</span><span>✓ Live online</span><span>✓ Aufzeichnung für Angemeldete</span></div>
+    <div class="zahlen-2">
+      <div class="z"><b>20+</b><span>Personal Brands begleitet</span></div>
+      <div class="z"><b>6.500+</b><span>Verkaufsgespräche geführt</span></div>
+      <div class="z"><b>1,8 Mio. €</b><span>Umsatz abgeschlossen</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="fuss">
+  <img src="img/ms/logo.png" alt="Vendera Sales" width="120" height="26">
+  <div><a href="https://vendera-sales.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="https://vendera-sales.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></div>
+  <div style="margin-top:12px">© 2026 Vendera Sales · Sarah Florin</div>
+</footer>
+
+<div class="vd-consent" id="consent"><span>Wir möchten messen, wie diese Seite gefunden wird, und nutzen dafür das Meta-Pixel. Das passiert nur mit deiner Zustimmung. Mehr in der <a href="https://vendera-sales.de/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span><button type="button" id="c-no">Nein</button><button type="button" class="ja" id="c-yes">Einverstanden</button></div>
+
+<script src="assets/vplayer.js?v=1" defer></script>
+<script>
+/* ===== EINSTELLUNGEN ===== */
+window.VENDERA={
+  wjHash:'8wwwymty', // WebinarJam-Webinar "Das Magic Script"
+  formEndpoint:'', // Archiv: kein Tracking, // Ereignisse ins Vendera-CRM
+  metaPixelId:'', // Archiv: kein Pixel,  // Meta-Pixel-ID
+  pixelSofort:true,  // Testbetrieb seit 23.11.: Pixel lädt sofort, ohne Cookie-Banner (false = wieder mit Zustimmung)
+  videos:{Simone:'r2dwvne7ij',Nadin:'01ferdvedt',Tina:'fcuu983815',Laura:'791eoio3ib'} // Wistia-IDs der Kundinnen-Videos
+};
+(function(){
+  var C=window.VENDERA;
+  function $(id){return document.getElementById(id);}
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+
+  // Kundinnen-Videos: Wistia erst beim Klick laden
+  document.querySelectorAll('[data-video]').forEach(function(b){
+    var name=b.getAttribute('data-video'); if(!C.videos[name])return;
+    b.addEventListener('click',function(){
+      var f=document.createElement('iframe');
+      f.src='https://fast.wistia.net/embed/iframe/'+C.videos[name]+'?autoPlay=true&videoFoam=false&fitStrategy=cover&playerColor=D4B161&settingsControl=false&playbackRateControl=false';
+      f.title='Erfahrung von '+name;f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+      b.parentNode.appendChild(f); zaehle('video_kundin_'+name.toLowerCase());
+    });
+  });
+
+  // Herkunft (für die Auswertung der Anzeigen)
+  var SITZUNG=Math.random().toString(36).slice(2)+Date.now().toString(36);
+  var q=new URLSearchParams(location.search), herkunft={};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){if(q.get(k))herkunft[k]=q.get(k);});
+  herkunft.ab_test='seite-fynn'; herkunft.variante='a';
+  function senden(daten){
+    if(!C.formEndpoint)return Promise.resolve();
+    daten.sitzung=SITZUNG;
+    return fetch(C.formEndpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(daten)});
+  }
+  function zaehle(name){if(!C.formEndpoint)return;senden({typ:'event',name:name,seite:location.href,herkunft:herkunft}).catch(function(){});}
+  var UID=store('vendera_uid'); if(!UID){UID='v'+Math.random().toString(36).slice(2)+Date.now().toString(36);store('vendera_uid',UID);}
+  function keks(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
+  function fb(){return window.fbq?window.fbq:function(){};}
+  zaehle('pageview');
+  window.vpEvent=function(n){zaehle('video_'+n);fb()('trackCustom','Video_'+n);};
+
+  // Deep Tracking: Scrolltiefe und Verweildauer
+  var tiefen=[25,50,75,100], erreicht={};
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement, p=(h.scrollTop+innerHeight)/h.scrollHeight*100;
+    tiefen.forEach(function(t){if(p>=t-2&&!erreicht[t]){erreicht[t]=1;zaehle('scroll_'+t);
+      if(t===50)fb()('track','ViewContent',{content_name:'Workshop Das Magic Script'});
+      if(t>=50)fb()('trackCustom','Scroll_'+t);}});
+  },{passive:true});
+  [15,30,60,120].forEach(function(sek){setTimeout(function(){if(document.visibilityState!=='hidden'){zaehle('zeit_'+sek);if(sek>=30)fb()('trackCustom','Verweildauer_'+sek);}},sek*1000);});
+
+  // Meta-Pixel
+  function pixel(){
+    if(!C.metaPixelId||window.fbq&&window.fbq.vdInit)return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',C.metaPixelId,{external_id:UID});fbq('track','PageView',{},{eventID:'pv_'+SITZUNG});fbq.vdInit=1;
+  }
+  if(C.metaPixelId&&C.pixelSofort){pixel();}
+  else if(C.metaPixelId){
+    var z=store('vendera_consent');
+    if(z==='ja')pixel(); else if(z!=='nein')$('consent').classList.add('on');
+    $('c-yes').onclick=function(){store('vendera_consent','ja');$('consent').classList.remove('on');pixel();};
+    $('c-no').onclick=function(){store('vendera_consent','nein');$('consent').classList.remove('on');};
+  }
+
+  // Anmeldung über WebinarJam: Meldung an CRM und Meta (Conversions API), Rückgabe der event_id für das Pixel
+  window.vdWjAnmeldung=function(){
+    var eid='lead_'+SITZUNG;
+    var d=JSON.stringify({typ:'event',name:'wj_anmeldung',sitzung:SITZUNG,seite:location.href,herkunft:herkunft,event_id:eid,uid:UID,fbp:keks('_fbp'),fbc:keks('_fbc')});
+    var ok=false;
+    try{ok=!!(navigator.sendBeacon&&navigator.sendBeacon(C.formEndpoint,new Blob([d],{type:'text/plain;charset=UTF-8'})));}catch(x){}
+    if(!ok){try{fetch(C.formEndpoint,{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain;charset=UTF-8'},body:d});}catch(x){}}
+    return eid;
+  };
+
+  var geklickt=false;
+  function wjSkript(ziel){
+    var sc=document.createElement('script');
+    sc.src='https://event.webinarjam.com/register/'+C.wjHash+'/embed-form?formButtonText=Jetzt+registrieren&formAccentColor=%23d4b161&formAccentOpacity=1&formBgColor=%23ffffff&formBgOpacity=1';
+    sc.async=true; sc.onload=function(){document.documentElement.classList.add('wj-ok');};
+    sc.onerror=function(){document.documentElement.classList.add('wj-fehler');};
+    ziel.appendChild(sc);
+  }
+  if(C.wjHash){
+    // Popup mit Sarahs Foto und dem Original-Formular von WebinarJam (lädt im Hintergrund vor)
+    var m=document.createElement('div'); m.id='vd-wj'; m.setAttribute('role','dialog'); m.setAttribute('aria-modal','true'); m.setAttribute('aria-label','Für den Workshop registrieren');
+    m.innerHTML='<div class="vd-wj-card"><button type="button" class="vd-wj-x" aria-label="Schließen">&times;</button>'
+      +'<img class="vd-wj-foto" src="img/ms/sarah-profil.jpg" alt="Sarah Florin" width="96" height="96">'
+      +'<div class="vd-wj-name">Sarah Florin</div><div class="vd-wj-titel">Das Magic Script</div>'
+      +'<div class="vd-wj-sub">Kostenloser Live-Workshop · Sonntag, 29.11. · 11:00 Uhr</div>'
+      +'<div class="wj-embed-wrapper vd-wj-form" data-webinar-hash="'+C.wjHash+'"></div></div>';
+    document.body.appendChild(m);
+    wjSkript(m.querySelector('.vd-wj-form'));
+    // Zweites Formular direkt im Schlussabschnitt
+    var inl=document.querySelector('.wj-inline'); if(inl)wjSkript(inl);
+    var zu=function(){m.classList.remove('on');document.documentElement.classList.remove('vd-wj-offen');};
+    m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.vd-wj-x'))zu();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')zu();});
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href="#anmelden"]'); if(!a)return;
+    if(!geklickt){geklickt=true;zaehle('form_open');fb()('trackCustom','Registrierung_geoeffnet');}
+    if(!document.documentElement.classList.contains('wj-ok'))return; // ohne WebinarJam: zum Schlussabschnitt springen
+    e.preventDefault(); $('vd-wj').classList.add('on'); document.documentElement.classList.add('vd-wj-offen');
+  });
+  // Falls WebinarJam nach 8 Sekunden nicht geladen ist: Ersatz-Link zeigen
+  setTimeout(function(){if(!document.documentElement.classList.contains('wj-ok'))document.documentElement.classList.add('wj-fehler');},8000);
+})();
+</script>
+<script>
+/* Countdown im Schlussabschnitt */
+(function(){
+  var box=document.getElementById('vd-timer'); if(!box)return;
+  var START=Date.parse('2026-11-29T11:00:00+01:00'), ENDE=START+90*60*1000;
+  var el={}; ['d','h','m','s'].forEach(function(k){el[k]=box.querySelector('[data-t="'+k+'"]');});
+  var p=function(n){return (n<10?'0':'')+n;};
+  function tick(){
+    var r=START-Date.now();
+    if(r<=0){ box.querySelector('.vd-t-l').textContent = Date.now()<ENDE ? 'Der Live-Workshop läuft gerade' : 'Der Live-Workshop ist vorbei'; box.querySelector('.vd-t-row').style.display='none'; return; }
+    var s=Math.floor(r/1000);
+    el.d.textContent=p(Math.floor(s/86400)); el.h.textContent=p(Math.floor(s%86400/3600)); el.m.textContent=p(Math.floor(s%3600/60)); el.s.textContent=p(s%60);
+    setTimeout(tick,1000-(Date.now()%1000));
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
