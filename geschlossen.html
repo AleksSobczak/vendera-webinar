@@ -80,7 +80,7 @@ h1{font-weight:400;font-size:clamp(40px,7.4vw,68px);line-height:1.04;letter-spac
 <script>
 /* Aufruf zählen (Dashboard), ohne Cookies */
 try{var sid=(sessionStorage.getItem('vd_sitzung')||Math.random().toString(36).slice(2,14));sessionStorage.setItem('vd_sitzung',sid);
-fetch('https://phpafnimpbwbqgswqxqc.supabase.co/functions/v1/vendera-intake',{method:'POST',headers:{'content-type':'application/json'},keepalive:true,body:JSON.stringify({typ:'event',name:'pageview',seite:location.href,sitzung:sid})}).catch(function(){});}catch(e){}
+fetch('https://fvyobebvuiymxysepxnq.supabase.co/functions/v1/vendera-intake',{method:'POST',headers:{'content-type':'application/json'},keepalive:true,body:JSON.stringify({typ:'event',name:'pageview',seite:location.href,sitzung:sid})}).catch(function(){});}catch(e){}
 </script>
 </body>
 </html>
